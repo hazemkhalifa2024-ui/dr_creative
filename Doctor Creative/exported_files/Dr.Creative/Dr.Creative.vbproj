@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{87BFB285-D4A7-4833-95E3-56F92D3DA197}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Dr.Creative</RootNamespace>
+    <AssemblyName>Dr.Creative</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Dr.Creative.ico</ApplicationIcon>
+    <StartupObject>Dr.Creative.My.MyApplication</StartupObject>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42314</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42314</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Data.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.Data.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v20.1.Core">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.Printing.v20.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.Utils.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Xpo.v20.1" />
+    <Reference Include="DevExpress.XtraBars.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.XtraBars.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.XtraEditors.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.XtraGrid.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.XtraPrinting.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v20.1">
+      <HintPath>..\..\New Files\Debug\Debug\DevExpress.XtraReports.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System">
+      <HintPath>..\..\New Files\Debug\Debug\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data">
+      <HintPath>..\..\New Files\Debug\Debug\System.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>..\..\New Files\Debug\Debug\System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management">
+      <HintPath>..\..\New Files\Debug\Debug\System.Management.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <HintPath>..\..\New Files\Debug\Debug\System.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>..\..\New Files\Debug\Debug\System.Xml.Linq.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="My Project\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActivationForm.Designer.vb">
+      <DependentUpon>ActivationForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ActivationForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddExpenseCategory.Designer.vb">
+      <DependentUpon>AddExpenseCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddExpenseCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewExpenseForm.Designer.vb">
+      <DependentUpon>AddNewExpenseForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddNewExpenseForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewUserForm.Designer.vb">
+      <DependentUpon>AddNewUserForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddNewUserForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPatientForm.Designer.vb">
+      <DependentUpon>AddPatientForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddPatientForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AppSession.vb" />
+    <Compile Include="DatabaseConfiguration.Designer.vb">
+      <DependentUpon>DatabaseConfiguration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DatabaseConfiguration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DatabaseHelper.vb" />
+    <Compile Include="DeviceInfo.vb" />
+    <Compile Include="ExpensesForm.Designer.vb">
+      <DependentUpon>ExpensesForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ExpensesForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrescription.Designer.vb">
+      <DependentUpon>frmPrescription.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrescription.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrescriptionsList.Designer.vb">
+      <DependentUpon>frmPrescriptionsList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrescriptionsList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRMSettings.Designer.vb">
+      <DependentUpon>FRMSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FRMSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IncomeFRM.Designer.vb">
+      <DependentUpon>IncomeFRM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="IncomeFRM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LicenseHelper.vb" />
+    <Compile Include="LoginForm.Designer.vb">
+      <DependentUpon>LoginForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main_Form.Designer.vb">
+      <DependentUpon>Main_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Main_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MediciensFRM.Designer.vb">
+      <DependentUpon>MediciensFRM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MediciensFRM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My\InternalXmlHelper.vb" />
+    <Compile Include="My\MyApplication.vb" />
+    <Compile Include="My\MyComputer.vb" />
+    <Compile Include="My\MyProject.vb" />
+    <Compile Include="My\MySettingsProperty.vb" />
+    <Compile Include="My\Resources\Resources.vb" />
+    <Compile Include="Payment.Designer.vb">
+      <DependentUpon>Payment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrescriptionReport.vb" />
+    <Compile Include="QuickBookingForm.Designer.vb">
+      <DependentUpon>QuickBookingForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="QuickBookingForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevenueForm.Designer.vb">
+      <DependentUpon>RevenueForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RevenueForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchPatientForm.Designer.vb">
+      <DependentUpon>SearchPatientForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SearchPatientForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiceManagementForm.Designer.vb">
+      <DependentUpon>ServiceManagementForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceManagementForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings.Designer.vb">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="UsersManagement.Designer.vb">
+      <DependentUpon>UsersManagement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UsersManagement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VB$AnonymousDelegate_0.vb" />
+    <Compile Include="Waitingform.Designer.vb">
+      <DependentUpon>Waitingform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Waitingform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WaitingListForm.Designer.vb">
+      <DependentUpon>WaitingListForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WaitingListForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="waitingsession.vb" />
+    <Compile Include="writesession.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ActivationForm.resources" />
+    <EmbeddedResource Include="AddExpenseCategory.resources" />
+    <EmbeddedResource Include="AddNewExpenseForm.resources" />
+    <EmbeddedResource Include="AddNewUserForm.resources" />
+    <EmbeddedResource Include="AddPatientForm.resources" />
+    <EmbeddedResource Include="DatabaseConfiguration.resources" />
+    <EmbeddedResource Include="exe.licenses" />
+    <EmbeddedResource Include="ExpensesForm.resources" />
+    <EmbeddedResource Include="Form1.resources" />
+    <EmbeddedResource Include="frmPrescription.resources" />
+    <EmbeddedResource Include="frmPrescriptionsList.resources" />
+    <EmbeddedResource Include="FRMSettings.resources" />
+    <EmbeddedResource Include="IncomeFRM.resources" />
+    <EmbeddedResource Include="LoginForm.resources" />
+    <EmbeddedResource Include="Main_Form.resources" />
+    <EmbeddedResource Include="MediciensFRM.resources" />
+    <EmbeddedResource Include="Payment.resources" />
+    <EmbeddedResource Include="PrescriptionReport.resources" />
+    <EmbeddedResource Include="QuickBookingForm.resources" />
+    <EmbeddedResource Include="Resources.resources" />
+    <EmbeddedResource Include="RevenueForm.resources" />
+    <EmbeddedResource Include="SearchPatientForm.resources" />
+    <EmbeddedResource Include="ServiceManagementForm.resources" />
+    <EmbeddedResource Include="UsersManagement.resources" />
+    <EmbeddedResource Include="Waitingform.resources" />
+    <EmbeddedResource Include="WaitingListForm.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

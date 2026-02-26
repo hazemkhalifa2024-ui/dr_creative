@@ -1,0 +1,2 @@
+Z:\Hazem\Desktop Application\Doctor Creative\exported_files\Dr.Creative\obj\Debug\Dr.Creative.vbproj.AssemblyReference.cache
+Z:\Hazem\Desktop Application\Doctor Creative\exported_files\Dr.Creative\obj\Debug\Dr.Creative.vbproj.CoreCompileInputs.cache

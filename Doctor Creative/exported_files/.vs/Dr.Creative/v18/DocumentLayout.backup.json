@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|z:\\hazem\\desktop application\\doctor creative\\exported_files\\dr.creative\\expensesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|solutionrelative:dr.creative\\expensesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|z:\\hazem\\desktop application\\doctor creative\\exported_files\\dr.creative\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|solutionrelative:dr.creative\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\dr.creative\\addnewuserform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{87BFB285-D4A7-4833-95E3-56F92D3DA197}|Dr.Creative\\Dr.Creative.vbproj|solutionrelative:dr.creative\\addnewuserform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpensesForm.vb [Design]",
+              "DocumentMoniker": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\ExpensesForm.vb",
+              "RelativeDocumentMoniker": "Dr.Creative\\ExpensesForm.vb",
+              "ToolTip": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\ExpensesForm.vb [Design]",
+              "RelativeToolTip": "Dr.Creative\\ExpensesForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-22T23:46:40.142Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\Form1.vb",
+              "RelativeDocumentMoniker": "Dr.Creative\\Form1.vb",
+              "ToolTip": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\Form1.vb [Design]",
+              "RelativeToolTip": "Dr.Creative\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-17T22:59:25.269Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddNewUserForm.vb",
+              "DocumentMoniker": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\AddNewUserForm.vb",
+              "RelativeDocumentMoniker": "Dr.Creative\\AddNewUserForm.vb",
+              "ToolTip": "Z:\\Hazem\\Desktop Application\\Doctor Creative\\exported_files\\Dr.Creative\\AddNewUserForm.vb",
+              "RelativeToolTip": "Dr.Creative\\AddNewUserForm.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-17T22:57:59.118Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
